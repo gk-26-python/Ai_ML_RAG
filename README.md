@@ -1,4 +1,6 @@
-# Configuration
+# Ai_ML_RAG
+
+## Configuration
 
 Copy `.env.example` to `.env`, set `CHROMA_PERSIST_DIRECTORY` to the folder
 where ChromaDB should store its database, and set `GROQ_API_KEY` to your Groq
